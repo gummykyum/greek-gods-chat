@@ -112,4 +112,11 @@ form.addEventListener("submit", async (e) => {
   }
 });
 
+// ---------- Reset the current conversation ----------
+document.getElementById("reset-btn").addEventListener("click", () => {
+  if (!currentGod) return;
+  history[currentGod] = [];
+  renderHistory();
+});
+
 loadGods();

@@ -47,6 +47,18 @@ body {
 }
 .god-emoji { font-size: 2rem; }
 .god-name { font-size: 1.2rem; color: #c9a84c; }
+.reset-btn {
+  margin-left: auto;
+  padding: 8px 14px;
+  background: transparent;
+  border: 1px solid #2b365c;
+  border-radius: 8px;
+  color: #8a8fa3;
+  font-family: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+.reset-btn:hover { border-color: #c9a84c; color: #c9a84c; }
 .god-title { font-size: 0.85rem; color: #8a8fa3; }
 
 .messages {
