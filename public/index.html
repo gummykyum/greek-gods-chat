@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mount Olympus Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <h1>⛰️ Mount Olympus</h1>
+      <p class="tagline">Speak with the gods</p>
+      <nav id="god-list" class="god-list">
+        <!-- God buttons are inserted here by app.js -->
+      </nav>
+    </aside>
+
+    <main class="chat">
+      <header id="chat-header" class="chat-header">
+        <span id="god-emoji" class="god-emoji">⚡</span>
+        <div>
+          <div id="god-name" class="god-name">Zeus</div>
+          <div id="god-title" class="god-title">King of the Gods</div>
+        </div>
+      </header>
+
+      <div id="messages" class="messages">
+        <div class="notice">You stand before the throne. Speak, mortal.</div>
+      </div>
+
+      <form id="chat-form" class="chat-form">
+        <input id="chat-input" type="text" autocomplete="off"
+               placeholder="Address the god..." />
+        <button type="submit">Send</button>
+      </form>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
