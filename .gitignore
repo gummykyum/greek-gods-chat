@@ -1,0 +1,10 @@
+# Secrets — the .env file holds your API key and must NEVER be committed
+.env
+
+# Python virtual environment and caches
+venv/
+__pycache__/
+*.pyc
+
+# macOS noise
+.DS_Store
