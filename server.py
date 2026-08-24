@@ -17,7 +17,7 @@ import anthropic
 
 from gods import GODS
 
-PORT = 8000
+PORT = int(os.environ.get("PORT", "8000"))
 MODEL = "claude-opus-5"
 
 

@@ -5,7 +5,8 @@
       "name": "olympus",
       "runtimeExecutable": "/Users/kyumyoon/Documents/Claude/Project 5- AI chat/venv/bin/python",
       "runtimeArgs": ["server.py"],
-      "port": 8000
+      "port": 8000,
+      "autoPort": true
     }
   ]
 }
